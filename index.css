@@ -1,0 +1,203 @@
+
+
+html {
+    
+     scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(31, 31, 31);
+    padding: 1.5rem;
+    font-weight: bold;
+}
+
+.header-logo{
+    height: 50px;
+    width: auto; /*
+    margin-top: 1.5rem;
+    margin-left: 2rem;
+    margin-bottom: 1.5rem;
+    margin-right: 1rem; */
+}
+
+.logo-text{
+    display: flex;
+    align-items: center;
+}
+
+.header-left{
+    display:flex;
+    gap: 1rem;
+    color: white;
+}
+
+.nav-items{
+    display: flex;
+    gap: 1rem;   
+}
+
+ul{
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+a{
+  text-decoration: none;
+  color: white;
+}
+
+.hero{
+    display: flex;
+    justify-content: center;
+    padding: 48px;
+    gap: 5rem;
+    background-color: rgb(165, 0, 0);
+}
+
+.hero-right img{
+    display: block;
+    border-radius: 10%;
+}
+
+.hero-left{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    gap: 2rem;
+    max-width: 400px;
+    color: white;
+}
+
+h1, h2{
+    margin:0px;
+    padding: 0px;
+}
+
+.header-left-button button{
+    padding: 0.5rem;
+    border-radius: 5%;
+    border-width: 0px;
+    font-weight: bold;
+}
+
+.top-selling{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 5rem;
+}
+
+.top-selling-categories{
+    display: flex;
+    gap: 4rem;
+}
+
+.box{
+    min-height: 12rem;
+    min-width: 12rem;
+    border: 5px solid rgb(165, 0, 0);
+    margin-bottom: 1rem;
+    border-radius: 10%;
+    box-sizing: border-box;
+}
+
+.category-text{
+    text-align: center;
+    font-weight: bold;
+}
+
+.quote-section{
+    display: flex;
+    background-color: rgb(165, 0, 0);
+    justify-content: center;
+    padding: 5rem;
+}
+
+.quote-container{
+    display: flex;
+    flex-direction: column;
+    max-width: 750px;
+    gap: 0.5rem;
+}
+
+.author{
+    text-align: end;
+    font-weight: bold;
+    color: white;
+    font-style: italic;
+    font-size: 1.5rem;
+}
+
+.quote{
+    font-style: italic;
+    font-size: 1.5rem;
+    color: white;
+}
+
+footer{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    padding: 1.5rem;
+    font-weight: bold;
+    background-color: rgb(31, 31, 31);
+    color: white;
+}
+
+h3, h4{
+    padding: 0px;
+    margin: 0px;
+}
+
+.call-to-action{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem;
+}
+
+.call-to-action-text-container{
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    color: white;
+    justify-content: center;
+}
+
+.call-to-action-box{
+    display: flex;
+    background-color: rgb(165, 0, 0);
+    padding: 2rem;
+    gap: 2rem;
+}
+
+.call-to-action-left-button button{
+    padding: 0.5rem;
+    border-radius: 5%;
+    border-width: 0px;
+    font-weight: bold;
+}
+
+.call-to-action-left-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cta-text-01{
+    font-weight: bold;
+}
+
